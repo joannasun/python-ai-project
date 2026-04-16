@@ -1,0 +1,52 @@
+2026-04-11 17:43:44,254 - agent - INFO - logger_handler.py:40 - hello world1
+2026-04-11 17:43:44,255 - agent - ERROR - logger_handler.py:41 - hello world2
+2026-04-11 17:43:44,255 - agent - DEBUG - logger_handler.py:42 - hello world3
+2026-04-11 17:43:44,255 - agent - WARNING - logger_handler.py:43 - hello world4
+2026-04-11 22:18:08,332 - agent - ERROR - file_handler.py:28 - [md5 获取文件]data 不是文件夹
+2026-04-11 22:18:08,333 - agent - ERROR - file_handler.py:9 - [md5 计算文件]pdf not exists
+2026-04-11 22:18:08,333 - agent - WARNING - vector_store.py:64 - [加载知识库]pdf is empty
+2026-04-11 22:18:08,334 - agent - ERROR - file_handler.py:9 - [md5 计算文件]txt not exists
+2026-04-11 22:18:08,334 - agent - WARNING - vector_store.py:64 - [加载知识库]txt is empty
+2026-04-11 22:24:43,903 - agent - ERROR - file_handler.py:31 - [md5 获取文件]data 不是文件夹
+2026-04-11 22:24:43,903 - agent - ERROR - file_handler.py:12 - [md5 计算文件]pdf not exists
+2026-04-11 22:24:43,904 - agent - WARNING - vector_store.py:64 - [加载知识库]pdf is empty
+2026-04-11 22:24:43,904 - agent - ERROR - file_handler.py:12 - [md5 计算文件]txt not exists
+2026-04-11 22:24:43,904 - agent - WARNING - vector_store.py:64 - [加载知识库]txt is empty
+2026-04-11 22:27:41,511 - agent - ERROR - file_handler.py:31 - [md5 获取文件]data 不是文件夹
+2026-04-11 22:27:41,511 - agent - ERROR - file_handler.py:12 - [md5 计算文件]pdf not exists
+2026-04-11 22:27:41,512 - agent - WARNING - vector_store.py:64 - [加载知识库]pdf is empty
+2026-04-11 22:27:41,512 - agent - ERROR - file_handler.py:12 - [md5 计算文件]txt not exists
+2026-04-11 22:27:41,512 - agent - WARNING - vector_store.py:64 - [加载知识库]txt is empty
+2026-04-11 22:33:46,083 - agent - ERROR - vector_store.py:74 - [加载知识库]D:\code\python\agent_project\md5.txt load error:txt_loader() got an unexpected keyword argument 'encoding'
+Traceback (most recent call last):
+  File "D:\code\python\agent_project\rag\vector_store.py", line 61, in load_documents
+    documents: list[Document] = get_file_docs(path)
+                                ~~~~~~~~~~~~~^^^^^^
+  File "D:\code\python\agent_project\rag\vector_store.py", line 47, in get_file_docs
+    loader = txt_loader(read_path, encoding="utf-8")
+TypeError: txt_loader() got an unexpected keyword argument 'encoding'
+2026-04-11 22:34:41,420 - agent - WARNING - vector_store.py:64 - [加载知识库]D:\code\python\agent_project\md5.txt is empty
+2026-04-11 22:35:52,495 - agent - ERROR - file_handler.py:30 - [md5 获取文件]data 不是文件夹
+2026-04-11 22:35:52,495 - agent - ERROR - file_handler.py:9 - [md5 计算文件]pdf not exists
+2026-04-11 22:35:52,496 - agent - WARNING - vector_store.py:64 - [加载知识库]pdf is empty
+2026-04-11 22:35:52,496 - agent - ERROR - file_handler.py:9 - [md5 计算文件]txt not exists
+2026-04-11 22:35:52,496 - agent - WARNING - vector_store.py:64 - [加载知识库]txt is empty
+2026-04-11 22:39:35,731 - agent - ERROR - file_handler.py:34 - [md5 获取文件]data 不是文件夹
+2026-04-11 22:39:35,731 - agent - ERROR - file_handler.py:9 - [md5 计算文件]pdf not exists
+2026-04-11 22:39:35,731 - agent - WARNING - vector_store.py:64 - [加载知识库]pdf is empty
+2026-04-11 22:39:35,732 - agent - ERROR - file_handler.py:9 - [md5 计算文件]txt not exists
+2026-04-11 22:39:35,732 - agent - WARNING - vector_store.py:64 - [加载知识库]txt is empty
+2026-04-11 22:42:12,470 - agent - WARNING - vector_store.py:64 - [加载知识库]D:\code\python\agent_project\data\扫地机器人100问.txt is empty
+2026-04-11 22:42:12,470 - agent - WARNING - vector_store.py:64 - [加载知识库]D:\code\python\agent_project\data\故障排除.txt is empty
+2026-04-11 22:42:12,471 - agent - WARNING - vector_store.py:64 - [加载知识库]D:\code\python\agent_project\data\维护保养.txt is empty
+2026-04-11 22:42:12,472 - agent - WARNING - vector_store.py:64 - [加载知识库]D:\code\python\agent_project\data\选购指南.txt is empty
+2026-04-11 22:42:12,703 - agent - WARNING - vector_store.py:64 - [加载知识库]D:\code\python\agent_project\data\问题.pdf is empty
+2026-04-11 22:46:54,118 - agent - INFO - vector_store.py:72 - [加载知识库]D:\code\python\agent_project\data\扫地机器人100问.txt load success
+2026-04-11 22:46:54,746 - agent - INFO - vector_store.py:72 - [加载知识库]D:\code\python\agent_project\data\故障排除.txt load success
+2026-04-11 22:46:55,377 - agent - INFO - vector_store.py:72 - [加载知识库]D:\code\python\agent_project\data\维护保养.txt load success
+2026-04-11 22:46:56,006 - agent - INFO - vector_store.py:72 - [加载知识库]D:\code\python\agent_project\data\选购指南.txt load success
+2026-04-11 22:46:56,881 - agent - INFO - vector_store.py:72 - [加载知识库]D:\code\python\agent_project\data\问题.pdf load success
+2026-04-11 23:24:59,702 - agent - ERROR - agent_tool.py:62 - [外部数据]获取数据失败:1002 2025-1
+2026-04-11 23:26:14,113 - agent - ERROR - agent_tool.py:62 - [外部数据]获取数据失败:1005 2025-06
+2026-04-11 23:26:58,610 - agent - ERROR - agent_tool.py:63 - [外部数据]获取数据失败:1005 2025-06
+2026-04-11 23:31:45,724 - agent - ERROR - agent_tool.py:64 - [外部数据]获取数据失败:1005 2025-06

@@ -1,0 +1,92 @@
+2026-04-12 00:11:06,700 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:15:04,525 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:15:06,368 - agent - INFO - middleware.py:16 - [工具调用] get_city_name 参数 {}
+2026-04-12 00:15:06,371 - agent - INFO - middleware.py:19 - [工具调用] get_city_name success
+2026-04-12 00:15:06,373 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-12 00:15:08,471 - agent - INFO - middleware.py:16 - [工具调用] get_weather 参数 {'city': '上海'}
+2026-04-12 00:15:08,473 - agent - INFO - middleware.py:19 - [工具调用] get_weather success
+2026-04-12 00:15:08,476 - agent - INFO - middleware.py:32 - [模型即将调用] 5条消息
+2026-04-12 00:15:11,799 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '扫地机器人保养指南 上海气候适配'}
+2026-04-12 00:15:14,919 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-12 00:15:14,921 - agent - INFO - middleware.py:32 - [模型即将调用] 7条消息
+2026-04-12 00:17:06,381 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:17:10,355 - agent - INFO - middleware.py:16 - [工具调用] get_city_name 参数 {}
+2026-04-12 00:17:10,357 - agent - INFO - middleware.py:19 - [工具调用] get_city_name success
+2026-04-12 00:17:10,358 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-12 00:17:14,607 - agent - INFO - middleware.py:16 - [工具调用] get_weather 参数 {'city': '深圳'}
+2026-04-12 00:17:14,608 - agent - INFO - middleware.py:19 - [工具调用] get_weather success
+2026-04-12 00:17:14,612 - agent - INFO - middleware.py:32 - [模型即将调用] 5条消息
+2026-04-12 00:17:19,597 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '深圳 高湿度 扫地机器人保养'}
+2026-04-12 00:17:21,988 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-12 00:17:21,994 - agent - INFO - middleware.py:32 - [模型即将调用] 7条消息
+2026-04-12 00:18:53,759 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:18:55,753 - agent - INFO - middleware.py:16 - [工具调用] get_city_name 参数 {}
+2026-04-12 00:18:55,754 - agent - INFO - middleware.py:19 - [工具调用] get_city_name success
+2026-04-12 00:18:55,756 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-12 00:18:58,247 - agent - INFO - middleware.py:16 - [工具调用] get_weather 参数 {'city': '北京'}
+2026-04-12 00:18:58,248 - agent - INFO - middleware.py:19 - [工具调用] get_weather success
+2026-04-12 00:18:58,251 - agent - INFO - middleware.py:32 - [模型即将调用] 5条消息
+2026-04-12 00:19:02,530 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '干燥气候 扫地机器人 保养'}
+2026-04-12 00:19:05,191 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-12 00:19:05,193 - agent - INFO - middleware.py:32 - [模型即将调用] 7条消息
+2026-04-12 00:27:52,215 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:29:30,048 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:29:30,048 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: HumanMessage | 内容: 扫地机器人如何清洗
+2026-04-12 00:29:34,056 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '扫地机器人清洗方法'}
+2026-04-12 00:29:37,154 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-12 00:29:37,155 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-12 00:29:37,156 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 扫地机器人清洗方法包括：定期清理主刷、边刷和滚刷上的毛发和杂物；用干布擦拭传感器和充电触点；清洁尘盒并用水冲洗滤网后晾干；避免水直接接触主机内部电子元件。
+2026-04-12 00:37:47,326 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:37:47,327 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: HumanMessage | 内容: 我的机器人在当前天气如何保养
+2026-04-12 00:37:49,328 - agent - INFO - middleware.py:16 - [工具调用] get_city_name 参数 {}
+2026-04-12 00:37:49,331 - agent - INFO - middleware.py:19 - [工具调用] get_city_name success
+2026-04-12 00:37:49,332 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-12 00:37:49,333 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 上海
+2026-04-12 00:37:51,221 - agent - INFO - middleware.py:16 - [工具调用] get_weather 参数 {'city': '上海'}
+2026-04-12 00:37:51,223 - agent - INFO - middleware.py:19 - [工具调用] get_weather success
+2026-04-12 00:37:51,225 - agent - INFO - middleware.py:32 - [模型即将调用] 5条消息
+2026-04-12 00:37:51,225 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: city上海天气晴朗。 气温26
+2026-04-12 00:37:53,777 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '晴朗天气 扫地机器人 保养建议'}
+2026-04-12 00:37:56,282 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-12 00:37:56,284 - agent - INFO - middleware.py:32 - [模型即将调用] 7条消息
+2026-04-12 00:37:56,284 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 晴朗天气下，扫地机器人保养建议包括：避免阳光直射，防止机身过热；定期清洁传感器和滚刷，防止灰尘堆积；保持充电座周围干燥、无遮挡。
+2026-04-12 00:40:14,029 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-12 00:40:14,030 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: HumanMessage | 内容: 帮我生成我的使用报告
+2026-04-12 00:40:16,956 - agent - INFO - middleware.py:16 - [工具调用] get_id 参数 {}
+2026-04-12 00:40:16,957 - agent - INFO - middleware.py:19 - [工具调用] get_id success
+2026-04-12 00:40:17,013 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-12 00:40:17,013 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 1004
+2026-04-12 00:40:18,542 - agent - INFO - middleware.py:16 - [工具调用] get_month 参数 {}
+2026-04-12 00:40:18,543 - agent - INFO - middleware.py:19 - [工具调用] get_month success
+2026-04-12 00:40:18,566 - agent - INFO - middleware.py:32 - [模型即将调用] 5条消息
+2026-04-12 00:40:18,567 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 2
+2026-04-12 00:40:21,589 - agent - INFO - middleware.py:16 - [工具调用] get_month 参数 {}
+2026-04-12 00:40:21,591 - agent - INFO - middleware.py:19 - [工具调用] get_month success
+2026-04-12 00:40:21,614 - agent - INFO - middleware.py:32 - [模型即将调用] 7条消息
+2026-04-12 00:40:21,614 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 3
+2026-04-12 00:40:24,293 - agent - INFO - middleware.py:16 - [工具调用] get_city_name 参数 {}
+2026-04-12 00:40:24,294 - agent - INFO - middleware.py:19 - [工具调用] get_city_name success
+2026-04-12 00:40:24,329 - agent - INFO - middleware.py:32 - [模型即将调用] 9条消息
+2026-04-12 00:40:24,329 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 北京
+2026-04-12 00:40:26,401 - agent - INFO - middleware.py:16 - [工具调用] get_month 参数 {}
+2026-04-12 00:40:26,402 - agent - INFO - middleware.py:19 - [工具调用] get_month success
+2026-04-12 00:40:26,437 - agent - INFO - middleware.py:32 - [模型即将调用] 11条消息
+2026-04-12 00:40:26,437 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 11
+2026-04-12 00:40:30,194 - agent - INFO - middleware.py:16 - [工具调用] get_external_data 参数 {'user_id': '1004', 'month': '2024-11'}
+2026-04-12 00:40:30,196 - agent - ERROR - agent_tool.py:63 - [外部数据]获取数据失败:1004 2024-11
+2026-04-12 00:40:30,197 - agent - INFO - middleware.py:19 - [工具调用] get_external_data success
+2026-04-12 00:40:30,198 - agent - INFO - middleware.py:32 - [模型即将调用] 13条消息
+2026-04-12 00:40:30,198 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 
+2026-04-12 00:40:32,906 - agent - INFO - middleware.py:16 - [工具调用] fill_context_for_report 参数 {}
+2026-04-12 00:40:32,907 - agent - INFO - middleware.py:19 - [工具调用] fill_context_for_report success
+2026-04-12 00:40:33,224 - agent - INFO - middleware.py:32 - [模型即将调用] 15条消息
+2026-04-12 00:40:33,225 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: fill_context_for_report 已经调用
+2026-04-12 00:40:35,643 - agent - INFO - middleware.py:16 - [工具调用] get_external_data 参数 {'user_id': '1004', 'month': '2024-11'}
+2026-04-12 00:40:35,644 - agent - ERROR - agent_tool.py:63 - [外部数据]获取数据失败:1004 2024-11
+2026-04-12 00:40:35,645 - agent - INFO - middleware.py:19 - [工具调用] get_external_data success
+2026-04-12 00:40:35,646 - agent - INFO - middleware.py:32 - [模型即将调用] 17条消息
+2026-04-12 00:40:35,647 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 
+2026-04-12 00:40:38,333 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '扫地机器人使用报告模板和保养建议'}
+2026-04-12 00:40:41,981 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-12 00:40:43,227 - agent - INFO - middleware.py:32 - [模型即将调用] 19条消息
+2026-04-12 00:40:43,228 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 扫地机器人使用报告模板应包含设备基本信息、使用时间与频次、清洁效果评估、常见问题记录及改进建议；保养建议包括定期清理主刷、边刷和滤网，及时清空尘盒，检查传感器清洁状况，避免在潮湿或有障碍物环境中运行，并按说明书要求更换耗材。

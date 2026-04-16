@@ -1,0 +1,17 @@
+2026-04-16 14:52:17,056 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-16 14:52:17,057 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: HumanMessage | 内容: 机器人如何清洗
+2026-04-16 14:52:23,945 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '扫地机器人清洗方法'}
+2026-04-16 14:52:26,912 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-16 14:52:27,757 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-16 14:52:27,758 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 扫地机器人清洗方法包括：定期清理主刷、边刷和滚刷上的毛发和杂物；用干布擦拭传感器和充电触点；清洁尘盒并用水冲洗滤网后晾干；避免水直接接触主机内部电子元件。
+2026-04-16 15:02:36,971 - agent - ERROR - file_handler.py:34 - [md5 获取文件]D:\code\python\data 不是文件夹
+2026-04-16 15:02:36,971 - agent - ERROR - file_handler.py:9 - [md5 计算文件]pdf not exists
+2026-04-16 15:02:36,972 - agent - WARNING - vector_store.py:64 - [加载知识库]pdf is empty
+2026-04-16 15:02:36,972 - agent - ERROR - file_handler.py:9 - [md5 计算文件]txt not exists
+2026-04-16 15:02:36,973 - agent - WARNING - vector_store.py:64 - [加载知识库]txt is empty
+2026-04-16 15:02:43,235 - agent - INFO - middleware.py:32 - [模型即将调用] 1条消息
+2026-04-16 15:02:43,236 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: HumanMessage | 内容: 如何清洗
+2026-04-16 15:02:50,930 - agent - INFO - middleware.py:16 - [工具调用] get_summarize 参数 {'query': '扫地机器人各部件清洗方法'}
+2026-04-16 15:02:54,182 - agent - INFO - middleware.py:19 - [工具调用] get_summarize success
+2026-04-16 15:02:55,178 - agent - INFO - middleware.py:32 - [模型即将调用] 3条消息
+2026-04-16 15:02:55,179 - agent - DEBUG - middleware.py:38 - [模型即将调用] 消息类型: ToolMessage | 内容: 主刷、边刷：取下后用清水冲洗，晾干；滤网：取出后轻拍或用吸尘器清理灰尘，水洗后彻底晾干；尘盒：清空垃圾后用干布擦拭，避免水洗；传感器：用干软布轻轻擦拭；充电触点：用干棉签或软布清洁。
